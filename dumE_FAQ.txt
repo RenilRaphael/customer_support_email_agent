@@ -1,0 +1,92 @@
+DumE Bluetooth Devices
+
+FAQs
+What does DumE sell?
+DumE sells two earbud variations, two headphone variations, and one speaker variation.
+
+How much do the earbuds cost?
+EB-1: Rs.1,000
+EB-2: Rs.2,000
+
+How much do the headphones cost?
+HP-1: Rs.1,500
+HP-2: Rs.4,000
+
+How much does the speaker cost?
+SP-1 costs Rs.8,000.
+
+How do I choose the right model?
+Compare the listed models and prices, and consider how you plan to use the device. Check the product listing or packaging for model-specific features and compatibility details.
+
+How do I connect a DumE device to my phone?
+Pairing a device
+Charge the device if needed.
+Turn it on and activate pairing mode using the model’s instructions.
+On your phone, tablet, or computer, open Bluetooth settings.
+Select the device name shown in the instructions or on the device.
+Confirm the connection if prompted.
+If it doesn’t appear, turn Bluetooth off and back on, then try again.
+
+Can I use a DumE device with my computer or tablet?
+It should work if your computer or tablet supports Bluetooth and is compatible with the device. 
+
+Warranty for each product:
+Earbuds and headphones have a warranty up to a year. The speakers have warranty up to 3 years.
+
+How long do i have to wait for my order to arrive?
+It should arrive within 3-5 days. At worst case, expect arrival within 10 days.
+
+User Guides
+
+Using earbuds
+Charge the earbuds and their case, if included.
+Remove the earbuds and follow the model’s instructions to turn them on and pair them.
+Adjust their fit comfortably and use your phone or other connected device to control audio.
+When finished, switch them off or return them to their case, following the model’s instructions.
+
+Using headphones
+Charge the headphones if they have a rechargeable battery.
+Turn them on and enter pairing mode.
+Select them in your device’s Bluetooth settings.
+Adjust the fit and use the controls described in the product instructions.
+Turn them off when you’re finished.
+
+Using the SP-1 speaker
+Charge or connect power to the speaker as described in its instructions.
+Turn it on and activate Bluetooth pairing mode.
+Select the speaker in your phone or other device’s Bluetooth settings.
+Play audio from the connected device and adjust the volume on the device or speaker.
+
+Troubleshooting Guides
+
+The device doesn’t appear in Bluetooth settings
+Make sure it’s powered on and in pairing mode.
+Move it closer to your phone or computer.
+Check whether it is already connected to another device; disconnect it there if necessary.
+Toggle Bluetooth off and on, then search again.
+
+The device appears but won’t connect
+Remove or “forget” the device in Bluetooth settings, then try pairing again.
+Restart both the audio device and the phone, tablet, or computer.
+Check the product instructions for any model-specific reset or pairing steps.
+
+There’s no sound
+Check that the Bluetooth connection is active.
+Raise the volume on both the audio source and the DumE device.
+Confirm that the correct audio output is selected on your phone or computer.
+Disconnect and reconnect the device.
+
+The audio cuts out
+Keep the connected device nearby and unobstructed.
+Check that the device has enough charge.
+Disconnect other Bluetooth connections that may be interfering, then reconnect.
+
+Only one earbud is producing sound
+Check that both earbuds are charged and switched on.
+Place both earbuds in their case, if applicable, and follow the model’s instructions to reconnect or reset them.
+Check your phone’s audio balance settings.
+
+The battery won’t charge
+Check that the cable and power source are working and properly connected.
+Inspect the charging contacts for dirt or obstruction and clean them gently with a dry, soft cloth.
+Refer to the model’s instructions for charging indicators and expected charging behavior.

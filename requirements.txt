@@ -1,0 +1,7 @@
+python-dotenv
+langchain
+langchain-google-genai
+langgraph
+langchain-chroma
+langchain-text-splitters
+mysql-connector-python

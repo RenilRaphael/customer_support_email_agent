@@ -1,4 +1,5 @@
 ```markdown
+```
 # DumE Customer Support Email Agent
 
 An autonomous AI email agent built for **DumE**, a Bluetooth audio device store. The agent reads incoming customer emails, retrieves relevant information from a relational database (MySQL) and a vector knowledge base (ChromaDB), applies business guardrails, and drafts professional email responses. It also intelligently filters out spam and abusive emails without generating a reply.
@@ -127,5 +128,4 @@ Evaluators can simply check the `outbox` and `reply_log` tables after running th
 └── README.md                # Project documentation
 ```
 > **⚠️ Disclaimer:** "DumE" is a completely fictional entity created solely for the purpose of this portfolio project. This repository is for educational and demonstration purposes only.
-
 ```
